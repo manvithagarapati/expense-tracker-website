@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Neo Wallet | Premium Expense Tracker</title>
+
+<meta name="description"
+content="Premium Neo Wallet Expense Tracker">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+rel="stylesheet">
+
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<div class="background-blur blur1"></div>
+<div class="background-blur blur2"></div>
+<div class="background-blur blur3"></div>
+
+<div class="app">
+
+<!-- =======================
+     SIDEBAR
+======================= -->
+
+<aside class="sidebar glass">
+
+<div class="logo">
+
+<i class="fa-solid fa-wallet"></i>
+
+<div>
+
+<h2>Neo Wallet</h2>
+
+<p>Premium Finance</p>
+
+</div>
+
+</div>
+
+<div class="profile">
+
+<img
+src="images/profile.jpg"
+alt="Profile">
+
+<h3>Manvitha</h3>
+
+<span>Premium User</span>
+
+</div>
+
+<nav>
+
+<a href="#dashboard">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+<a href="#wallet">
+
+<i class="fa-solid fa-credit-card"></i>
+
+Wallet
+
+</a>
+
+<a href="#analytics">
+
+<i class="fa-solid fa-chart-pie"></i>
+
+Analytics
+
+</a>
+
+<a href="#transactions">
+
+<i class="fa-solid fa-receipt"></i>
+
+Transactions
+
+</a>
+
+<a href="#budget">
+
+<i class="fa-solid fa-bullseye"></i>
+
+Budget
+
+</a>
+
+<a href="#footer">
+
+<i class="fa-solid fa-circle-info"></i>
+
+About
+
+</a>
+
+</nav>
+
+<button
+id="themeToggle">
+
+<i class="fa-solid fa-moon"></i>
+
+Dark Mode
+
+</button>
+
+</aside>
+
+<!-- =======================
+      MAIN CONTENT
+======================= -->
+
+<main class="content">
+
+<!-- =======================
+      TOP BAR
+======================= -->
+
+<header
+class="topbar glass">
+
+<div>
+
+<h1>
+
+Welcome Back 👋
+
+</h1>
+
+<p>
+
+Track your finances smarter.
+
+</p>
+
+</div>
+
+<div class="top-actions">
+
+<button class="icon-btn">
+
+<i class="fa-solid fa-bell"></i>
+
+</button>
+
+<button class="icon-btn">
+
+<i class="fa-solid fa-gear"></i>
+
+</button>
+
+<img
+src="images/profile.jpg"
+class="top-avatar"
+alt="User">
+
+</div>
+
+</header>
+
+<!-- =======================
+      HERO
+======================= -->
+
+<section
+id="dashboard"
+class="hero glass">
+
+<div class="hero-left">
+
+<h1>
+
+Manage Money Like Never Before
+
+</h1>
+
+<p>
+
+Neo Wallet helps you organize
+income, expenses, savings,
+budgets and analytics with a
+beautiful Apple-inspired design.
+
+</p>
+
+<div class="hero-buttons">
+
+<button class="primary-btn">
+
+Get Started
+
+</button>
+
+<button class="secondary-btn">
+
+Learn More
+
+</button>
+
+</div>
+
+</div>
+
+<div class="hero-right">
+
+<img
+src="images/hero.jpg"
+alt="Hero">
+
+</div>
+
+</section>
+
+<!-- =======================
+      WALLET GRID
+======================= -->
+
+<section
+id="wallet"
+class="wallet-grid">
+
+<div
+class="virtual-card">
+
+<div class="card-header">
+
+<span>
+
+Neo Debit
+
+</span>
+
+<i class="fa-solid fa-wifi"></i>
+
+</div>
+
+<h2>
+
+**** **** **** 2458
+
+</h2>
+
+<div class="card-footer">
+
+<div>
+
+<small>
+
+Card Holder
+
+</small>
+
+<h4>
+
+MANVITHA
+
+</h4>
+
+</div>
+
+<div>
+
+<small>
+
+Expires
+
+</small>
+
+<h4>
+
+12 / 30
+
+</h4>
+
+</div>
+
+</div>
+
+</div>
+
+<div
+class="stat-card glass">
+
+<img
+src="images/income.jpg"
+alt="Income">
+
+<h4>
+
+Income
+
+</h4>
+
+<h2
+id="incomeAmount">
+
+₹0
+
+</h2>
+
+</div>
+
+<div
+class="stat-card glass">
+
+<img
+src="images/expense.jpg"
+alt="Expense">
+
+<h4>
+
+Expense
+
+</h4>
+
+<h2
+id="expenseAmount">
+
+₹0
+
+</h2>
+
+</div>
+
+<div
+class="stat-card glass">
+
+<img
+src="images/savings.jpg"
+alt="Savings">
+
+<h4>
+
+Savings
+
+</h4>
+
+<h2
+id="savingAmount">
+
+₹0
+
+</h2>
+
+</div>
+
+<div
+class="stat-card glass">
+
+<img
+src="images/wallet.jpg"
+alt="Wallet">
+
+<h4>
+
+Wallet
+
+</h4>
+
+<h2
+id="walletAmount">
+
+₹0
+
+</h2>
+
+</div>
+
+</section>
+<!-- =======================
+      BUDGET SECTION
+======================= -->
+
+<section
+id="budget"
+class="budget glass">
+
+<div class="budget-header">
+
+<h2>
+
+Monthly Budget
+
+</h2>
+
+<span id="budgetPercent">
+
+0%
+
+</span>
+
+</div>
+
+<div class="progress-bar">
+
+<div
+id="progressFill"
+class="progress-fill">
+
+</div>
+
+</div>
+
+<div class="budget-details">
+
+<div>
+
+<h4>Total Budget</h4>
+
+<p id="budgetTotal">
+
+₹50,000
+
+</p>
+
+</div>
+
+<div>
+
+<h4>Remaining</h4>
+
+<p id="budgetRemaining">
+
+₹50,000
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =======================
+      ANALYTICS
+======================= -->
+
+<section
+id="analytics"
+class="analytics">
+
+<div class="glass analytics-card">
+
+<h2>
+
+Expense Analytics
+
+</h2>
+
+<canvas
+id="expenseChart">
+
+</canvas>
+
+</div>
+
+<div class="glass analytics-card">
+
+<h2>
+
+Monthly Overview
+
+</h2>
+
+<div class="overview-grid">
+
+<div class="overview-box">
+
+<h4>
+
+Transactions
+
+</h4>
+
+<h2 id="totalTransactions">
+
+0
+
+</h2>
+
+</div>
+
+<div class="overview-box">
+
+<h4>
+
+Income %
+
+</h4>
+
+<h2 id="incomePercent">
+
+0%
+
+</h2>
+
+</div>
+
+<div class="overview-box">
+
+<h4>
+
+Expense %
+
+</h4>
+
+<h2 id="expensePercent">
+
+0%
+
+</h2>
+
+</div>
+
+<div class="overview-box">
+
+<h4>
+
+Savings Rate
+
+</h4>
+
+<h2 id="savingRate">
+
+0%
+
+</h2>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =======================
+      TRANSACTION FORM
+======================= -->
+
+<section
+class="glass transaction-form">
+
+<h2>
+
+Add Transaction
+
+</h2>
+
+<div class="form-grid">
+
+<input
+id="title"
+type="text"
+placeholder="Transaction Title">
+
+<input
+id="amount"
+type="number"
+placeholder="Amount">
+
+<select
+id="type">
+
+<option value="income">
+
+Income
+
+</option>
+
+<option value="expense">
+
+Expense
+
+</option>
+
+</select>
+
+<button
+id="addBtn">
+
+Save Transaction
+
+</button>
+
+</div>
+
+</section>
+
+<!-- =======================
+      TRANSACTIONS
+======================= -->
+
+<section
+id="transactions"
+class="glass transactions">
+
+<div class="transaction-header">
+
+<h2>
+
+Recent Transactions
+
+</h2>
+
+<input
+id="search"
+type="text"
+placeholder="Search transactions...">
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>
+
+Title
+
+</th>
+
+<th>
+
+Type
+
+</th>
+
+<th>
+
+Amount
+
+</th>
+
+<th>
+
+Action
+
+</th>
+
+</tr>
+
+</thead>
+
+<tbody
+id="transactionList">
+
+</tbody>
+
+</table>
+
+</section>
+
+<!-- =======================
+      RECENT ACTIVITY
+======================= -->
+
+<section
+class="glass activity">
+
+<h2>
+
+Recent Activity
+
+</h2>
+
+<div
+id="activityList">
+
+<div class="activity-item">
+
+<i class="fa-solid fa-wallet"></i>
+
+<div>
+
+<h4>
+
+Welcome to Neo Wallet
+
+</h4>
+
+<p>
+
+Start adding transactions.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =======================
+      FOOTER
+======================= -->
+
+<footer
+id="footer"
+class="glass footer">
+
+<h2>
+
+Neo Wallet
+
+</h2>
+
+<p>
+
+Premium Expense Tracker with
+beautiful glassmorphism design.
+
+</p>
+
+<div class="footer-icons">
+
+<a href="#">
+
+<i class="fab fa-github"></i>
+
+</a>
+
+<a href="#">
+
+<i class="fab fa-linkedin"></i>
+
+</a>
+
+<a href="#">
+
+<i class="fab fa-instagram"></i>
+
+</a>
+
+<a href="#">
+
+<i class="fab fa-twitter"></i>
+
+</a>
+
+</div>
+
+<p>
+
+© 2026 Neo Wallet.
+All Rights Reserved.
+
+</p>
+
+</footer>
+
+</main>
+
+</div>
+
+<button
+class="floating-btn"
+id="floatingAdd">
+
+<i class="fa-solid fa-plus"></i>
+
+</button>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
